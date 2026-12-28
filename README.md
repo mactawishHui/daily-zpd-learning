@@ -19,6 +19,7 @@
 | **Day 6** | 2026-12-25 | [为什么 GPT/BERT 能反复训 10 轮，搜推模型一进第 2 轮就当场雪崩？——One-Epoch 现象、大脑“海马体 vs 新皮层”与特征工程隐蔽杀手](articles/2026-12-25-day6-one-epoch-phenomenon-cls-feature-leakage.md) | 推荐系统训练 × 认知神经科学（CLS） × 特征工程 | One-Epoch 单轮过拟合、MEDA 多轮重置 Embedding、海马体 vs 新皮层互补学习、数据时间穿越（Leakage）、训练-推理不一致（Skew） |
 | **Day 7** | 2026-12-26 | [为什么“人人都很包容”，最后却长出了最极端的隔离？以及为什么“连接越密”的网络反而越传不动危机？——复杂系统、阈值相变与级联窗口](articles/2026-12-26-day7-complex-systems-threshold-cascades-schelling-watts.md) | 复杂系统 × 统计物理（渗流相变） × 网络动力学 | 谢林隔离相变、Granovetter 阈值多米诺断层、Watts 随机网络级联双相变窗口、Haldane–May 鲁棒但脆弱悖论 |
 | **Day 8** | 2026-12-27 | [为什么排第 1 的平庸商品也能骗走最多点击，然后把精排越训越傻？——眼动位置偏差、反事实纠偏（IPS/PAL）与老虎机探索](articles/2026-12-27-day8-position-bias-counterfactual-ips-pal-bandits.md) | 人因工程（眼动） × 因果反事实排序 × 在线序贯决策 | 眼动暴露/信任偏差、跳过上方相对偏好、IPS 逆倾向加权与截断、华为 PAL 位置解耦塔、LinUCB 与汤普森采样 |
+| **Day 9** | 2026-12-28 | [为什么“看得越多，视觉神经元反而越沉默”？以及为什么“正常大脑反而更容易被空心面具骗”？——预测加工、残差编码与精度失衡边界](articles/2026-12-28-day9-predictive-coding-residual-brain-precision-weighting.md) | 计算神经科学 × 认知科学 × 信息压缩编码 | Rao & Ballard 视觉预测编码、V1 端抑效应、贝叶斯精度加权（Precision）、空心面具错觉、暗室悖论与主动推理 |
 
 ---
 
