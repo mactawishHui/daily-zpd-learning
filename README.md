@@ -23,6 +23,7 @@
 | **Day 10** | 2026-12-29 | [为什么“离线 AUC 涨了 12 个点”，模型上线却被老板叫停？——全局 AUC 骗局（GAUC）、延迟转化“假负样本”与古德哈特定律](articles/2026-12-29-day10-global-auc-trap-gauc-delayed-feedback-goodhart.md) | 信息检索评估 × 生存分析（右删失） × 度量哲学 | 全局 AUC 混比骗局、GAUC 分组加权（DIN 2018）、延迟反馈假负样本与正样本重放（Chapelle 2014）、Hand 2009 AUC 非一致性、古德哈特定律四变体 |
 | **Day 11** | 2026-12-30 | [为什么“下重罚、搞一刀切中心化监管”，反而把原本好好的系统彻底管崩了？——奥斯特罗姆公地治理、多中心秩序与“罚款即标价”挤出效应](articles/2026-12-30-day11-ostrom-commons-polycentric-governance-crowding-out.md) | 制度经济学 × 行为博弈论 × 平台与分布式治理 | 公地悲剧外部性算术、奥斯特罗姆公地自治原则（清晰边界/本地互监/阶梯惩罚/多中心嵌套）、制度挤出效应与“罚款即标价”、匿名与不可观测边界 |
 | **Day 12** | 2026-12-31 | [为什么用户刚买过机械键盘和婴儿纸尿裤，千万不能把他的历史行为“求平均”？——语境激活记忆、工作记忆极限与序列特征演化（DIN / MIND / SIM）](articles/2026-12-31-day12-context-memory-cowan4-din-mind-sim-sequential-features.md) | 认知心理学 × 搜推特征工程 × Transformer 序列建模 | 潜水员情境依赖记忆（Godden & Baddeley 1975）、Cowan 工作记忆 4±1 极限、Mean Pooling 坍缩 vs DIN 局部激活、MIND 多兴趣胶囊、SASRec 因果自注意力与 SIM 终身序列 |
+| **Day 13** | 2027-01-01 | [为什么雄孔雀要长出累死自己的大尾巴，小海龟却会集体爬向高速公路赴死？——障碍原理、红皇后假说与进化陷阱](articles/2027-01-01-day13-evolutionary-biology-handicap-principle-red-queen-trap.md) | 演化生物学 × 博弈信号理论 × 算法抗漂移 | 扎哈维障碍原理与差异成本单交叉（Spence 1973 / Grafen 1990）、红皇后共演化军备竞赛（Van Valen 1973）、进化陷阱与超常刺激（Schlaepfer 2002） |
 
 ---
 
