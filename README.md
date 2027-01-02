@@ -24,6 +24,7 @@
 | **Day 11** | 2026-12-30 | [为什么“下重罚、搞一刀切中心化监管”，反而把原本好好的系统彻底管崩了？——奥斯特罗姆公地治理、多中心秩序与“罚款即标价”挤出效应](articles/2026-12-30-day11-ostrom-commons-polycentric-governance-crowding-out.md) | 制度经济学 × 行为博弈论 × 平台与分布式治理 | 公地悲剧外部性算术、奥斯特罗姆公地自治原则（清晰边界/本地互监/阶梯惩罚/多中心嵌套）、制度挤出效应与“罚款即标价”、匿名与不可观测边界 |
 | **Day 12** | 2026-12-31 | [为什么用户刚买过机械键盘和婴儿纸尿裤，千万不能把他的历史行为“求平均”？——语境激活记忆、工作记忆极限与序列特征演化（DIN / MIND / SIM）](articles/2026-12-31-day12-context-memory-cowan4-din-mind-sim-sequential-features.md) | 认知心理学 × 搜推特征工程 × Transformer 序列建模 | 潜水员情境依赖记忆（Godden & Baddeley 1975）、Cowan 工作记忆 4±1 极限、Mean Pooling 坍缩 vs DIN 局部激活、MIND 多兴趣胶囊、SASRec 因果自注意力与 SIM 终身序列 |
 | **Day 13** | 2027-01-01 | [为什么雄孔雀要长出累死自己的大尾巴，小海龟却会集体爬向高速公路赴死？——障碍原理、红皇后假说与进化陷阱](articles/2027-01-01-day13-evolutionary-biology-handicap-principle-red-queen-trap.md) | 演化生物学 × 博弈信号理论 × 算法抗漂移 | 扎哈维障碍原理与差异成本单交叉（Spence 1973 / Grafen 1990）、红皇后共演化军备竞赛（Van Valen 1973）、进化陷阱与超常刺激（Schlaepfer 2002） |
+| **Day 14** | 2027-01-02 | [为什么把“价格 5999 元”和“销量 100 万”直接喂进深度学习，反而打不过树模型？——数值特征编码（AutoDis / PLE）、FM 冷门交叉与 MLP 的“乘法盲区”](articles/2027-01-02-day14-numerical-features-autodis-fm-dcnv2-mlp-multiplication.md) | 搜推特征工程 × 深度学习归纳偏置 × 心理物理学 | 韦伯-费希纳对数缩放、硬分桶 SBD/DBS 死穴、AutoDis 软分桶、周期数值编码（NeurIPS 2022）、FM 冷门组合泛化与 Rendle 2020 / DCN-v2 显式乘法交叉 |
 
 ---
 
